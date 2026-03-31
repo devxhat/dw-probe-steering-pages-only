@@ -1,0 +1,10 @@
+[project]
+name = "atlasdb"
+version = "0.8.0"
+description = "AtlasDB: Distributed database engine with Raft consensus"
+requires-python = ">=3.11"
+dependencies = ["msgpack>=1.0", "asyncio-extras>=1.0"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"

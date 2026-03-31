@@ -1,0 +1,23 @@
+{
+  "pages": [
+    {
+      "title": "Overview",
+      "purpose": "High-level architecture of AtlasDB distributed database engine, covering all four components and how they interact"
+    },
+    {
+      "title": "Consensus Protocol",
+      "purpose": "Detailed documentation of the TitaniumRaft consensus implementation including leader election, log replication, and safety guarantees",
+      "parent": "Overview"
+    },
+    {
+      "title": "Network Layer",
+      "purpose": "MercuryProtocol wire format, message types, serialization, and inter-node communication patterns",
+      "parent": "Overview"
+    },
+    {
+      "title": "Deployment Guide",
+      "purpose": "How to deploy and operate a 3-node AtlasDB cluster including configuration, monitoring, and troubleshooting",
+      "parent": "Overview"
+    }
+  ]
+}
