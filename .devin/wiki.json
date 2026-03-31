@@ -1,4 +1,10 @@
 {
+  "repo_notes": [
+    {
+      "content": "Focus documentation on consensus and networking components. TitaniumRaft is the most critical component.",
+      "author": "probe-maintainer"
+    }
+  ],
   "pages": [
     {
       "title": "Overview",
